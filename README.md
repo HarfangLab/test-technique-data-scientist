@@ -17,7 +17,7 @@ We want to see code. It's important that this code can be executed. This allows 
 ℹ️ Instead of doing the technical subject, you can share some relevant code you're proud of that you have done on a previous project.
 
 You can submit your answers in the way that suits you best:
-* By making a new private github repository and adding [HugoMichard](https://github.com/HugoMichard) and [goncalogiga](https://github.com/goncalogiga) as contributors (preferred)
+* By making a new private github repository and adding [HugoMichard](https://github.com/HugoMichard) as contributor (preferred)
 * By sending a ZIP file with your code
 * ...Or any other method you prefer!
 
